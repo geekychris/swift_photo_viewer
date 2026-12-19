@@ -30,6 +30,19 @@
 		83EF6D952EBD0C3700F39279 /* ResizableSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83EF6D912EBD0C3700F39279 /* ResizableSplitView.swift */; };
 		HT00000000000000000002 /* HoverThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = HT00000000000000000001 /* HoverThumbnailView.swift */; };
 				OW00000000000000000002 /* OpenWithPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = OW00000000000000000001 /* OpenWithPickerView.swift */; };
+		1B000200293AB20000000000 /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B000100293AB20000000000 /* TestSupport.swift */; };
+		1B000201293AB20000000000 /* DatabaseModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B000101293AB20000000000 /* DatabaseModelsTests.swift */; };
+		1B000202293AB20000000000 /* PhotoFilePathsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B000102293AB20000000000 /* PhotoFilePathsTests.swift */; };
+		1B000203293AB20000000000 /* DatabaseManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B000103293AB20000000000 /* DatabaseManagerTests.swift */; };
+		1B000301293AB20000000000 /* DatabaseModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000F293AB11000000000 /* DatabaseModels.swift */; };
+		1B000302293AB20000000000 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000011293AB11000000000 /* DatabaseManager.swift */; };
+		1B000303293AB20000000000 /* PhotoFile+Paths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B000005293AB20000000000 /* PhotoFile+Paths.swift */; };
+		1B00000B293AB20000000000 /* SQLite in Frameworks */ = {isa = PBXBuildFile; productRef = 1B00000C293AB20000000000 /* SQLite */; };
+		1C000205293AB20000000000 /* SimplifiedDuplicatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C000105293AB20000000000 /* SimplifiedDuplicatesView.swift */; };
+		1C000206293AB20000000000 /* DirectoryComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C000106293AB20000000000 /* DirectoryComparisonView.swift */; };
+		1B000304293AB20000000000 /* PhotoFile+Paths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B000005293AB20000000000 /* PhotoFile+Paths.swift */; };
+		1C000400293AB20000000000 /* DuplicateDeletionConfirmationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C000300293AB20000000000 /* DuplicateDeletionConfirmationView.swift */; };
+		1C000401293AB20000000000 /* SpeechInputButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C000301293AB20000000000 /* SpeechInputButton.swift */; };
 		/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -57,6 +70,16 @@
 		83EF6D922EBD0C3700F39279 /* SearchResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchResultsView.swift; sourceTree = "<group>"; };
 		HT00000000000000000001 /* HoverThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoverThumbnailView.swift; sourceTree = "<group>"; };
 				OW00000000000000000001 /* OpenWithPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWithPickerView.swift; sourceTree = "<group>"; };
+		1B000100293AB20000000000 /* TestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestSupport.swift; sourceTree = "<group>"; };
+		1B000101293AB20000000000 /* DatabaseModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseModelsTests.swift; sourceTree = "<group>"; };
+		1B000102293AB20000000000 /* PhotoFilePathsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoFilePathsTests.swift; sourceTree = "<group>"; };
+		1B000103293AB20000000000 /* DatabaseManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManagerTests.swift; sourceTree = "<group>"; };
+		1B000005293AB20000000000 /* PhotoFile+Paths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoFile+Paths.swift"; sourceTree = "<group>"; };
+		1B000002293AB20000000000 /* PhotoManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoManagerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C000105293AB20000000000 /* SimplifiedDuplicatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimplifiedDuplicatesView.swift; sourceTree = "<group>"; };
+		1C000106293AB20000000000 /* DirectoryComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectoryComparisonView.swift; sourceTree = "<group>"; };
+		1C000300293AB20000000000 /* DuplicateDeletionConfirmationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuplicateDeletionConfirmationView.swift; sourceTree = "<group>"; };
+		1C000301293AB20000000000 /* SpeechInputButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechInputButton.swift; sourceTree = "<group>"; };
 		/* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -65,6 +88,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				1A000026293AB14000000000 /* SQLite in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B000007293AB20000000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B00000B293AB20000000000 /* SQLite in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -113,6 +144,10 @@
 				1A000023293AB11000000000 /* SettingsView.swift */,
 				1A000027293AB15000000000 /* DatabaseDebugView.swift */,
 				1A000028293AB16000000000 /* DuplicatesByDirectoryView.swift */,
+				1C000300293AB20000000000 /* DuplicateDeletionConfirmationView.swift */,
+				1C000301293AB20000000000 /* SpeechInputButton.swift */,
+				1C000105293AB20000000000 /* SimplifiedDuplicatesView.swift */,
+				1C000106293AB20000000000 /* DirectoryComparisonView.swift */,
 			
 				HT00000000000000000001 /* HoverThumbnailView.swift */,
 				OW00000000000000000001 /* OpenWithPickerView.swift */,);
@@ -123,6 +158,7 @@
 			isa = PBXGroup;
 			children = (
 				1A0000FF293AB0F000000000 /* PhotoManager */,
+				1B000003293AB20000000000 /* PhotoManagerTests */,
 				1A0000FE293AB0F000000000 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -131,6 +167,7 @@
 			isa = PBXGroup;
 			children = (
 				1A0000FD293AB0F000000000 /* PhotoManager.app */,
+				1B000002293AB20000000000 /* PhotoManagerTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -141,12 +178,32 @@
 				1A000000293AB0F000000000 /* PhotoManagerApp.swift */,
 				1A00000E293AB10000000000 /* Models */,
 				1A000010293AB10000000000 /* Services */,
+				1B000004293AB20000000000 /* Extensions */,
 				1A000018293AB10000000000 /* Views */,
 				1A000004293AB0F200000000 /* Assets.xcassets */,
 				1A000009293AB0F200000000 /* PhotoManager.entitlements */,
 				1A000006293AB0F200000000 /* Preview Content */,
 			);
 			path = PhotoManager;
+			sourceTree = "<group>";
+		};
+		1B000003293AB20000000000 /* PhotoManagerTests */ = {
+			isa = PBXGroup;
+			children = (
+				1B000100293AB20000000000 /* TestSupport.swift */,
+				1B000101293AB20000000000 /* DatabaseModelsTests.swift */,
+				1B000102293AB20000000000 /* PhotoFilePathsTests.swift */,
+				1B000103293AB20000000000 /* DatabaseManagerTests.swift */,
+			);
+			path = PhotoManagerTests;
+			sourceTree = "<group>";
+		};
+		1B000004293AB20000000000 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				1B000005293AB20000000000 /* PhotoFile+Paths.swift */,
+			);
+			path = Extensions;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -172,6 +229,25 @@
 			productReference = 1A0000FD293AB0F000000000 /* PhotoManager.app */;
 			productType = "com.apple.product-type.application";
 		};
+		1B000001293AB20000000000 /* PhotoManagerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B000008293AB20000000000 /* Build configuration list for PBXNativeTarget "PhotoManagerTests" */;
+			buildPhases = (
+				1B000006293AB20000000000 /* Sources */,
+				1B000007293AB20000000000 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhotoManagerTests;
+			packageProductDependencies = (
+				1B00000C293AB20000000000 /* SQLite */,
+			);
+			productName = PhotoManagerTests;
+			productReference = 1B000002293AB20000000000 /* PhotoManagerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -183,6 +259,9 @@
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
 					1A0000FC293AB0F000000000 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					1B000001293AB20000000000 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
@@ -204,6 +283,7 @@
 			projectRoot = "";
 			targets = (
 				1A0000FC293AB0F000000000 /* PhotoManager */,
+				1B000001293AB20000000000 /* PhotoManagerTests */,
 			);
 		};
 /* End PBXProject section */
@@ -243,9 +323,28 @@
 				1A000028293AB15000000000 /* DatabaseDebugView.swift in Sources */,
 				1A000029293AB16000000000 /* DuplicatesByDirectoryView.swift in Sources */,
 				1A000001293AB0F000000000 /* PhotoManagerApp.swift in Sources */,
+				1C000400293AB20000000000 /* DuplicateDeletionConfirmationView.swift in Sources */,
+				1C000401293AB20000000000 /* SpeechInputButton.swift in Sources */,
+				1C000205293AB20000000000 /* SimplifiedDuplicatesView.swift in Sources */,
+				1C000206293AB20000000000 /* DirectoryComparisonView.swift in Sources */,
+				1B000304293AB20000000000 /* PhotoFile+Paths.swift in Sources */,
 			
 				HT00000000000000000002 /* HoverThumbnailView.swift in Sources */,
 				OW00000000000000000002 /* OpenWithPickerView.swift in Sources */,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B000006293AB20000000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B000200293AB20000000000 /* TestSupport.swift in Sources */,
+				1B000201293AB20000000000 /* DatabaseModelsTests.swift in Sources */,
+				1B000202293AB20000000000 /* PhotoFilePathsTests.swift in Sources */,
+				1B000203293AB20000000000 /* DatabaseManagerTests.swift in Sources */,
+				1B000301293AB20000000000 /* DatabaseModels.swift in Sources */,
+				1B000302293AB20000000000 /* DatabaseManager.swift in Sources */,
+				1B000303293AB20000000000 /* PhotoFile+Paths.swift in Sources */,
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
@@ -419,6 +518,33 @@
 			};
 			name = Release;
 		};
+		1B000009293AB20000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PhotoManagerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1B00000A293AB20000000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PhotoManagerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -440,6 +566,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		1B000008293AB20000000000 /* Build configuration list for PBXNativeTarget "PhotoManagerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B000009293AB20000000000 /* Debug */,
+				1B00000A293AB20000000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -455,6 +590,11 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		1A000025293AB14000000000 /* SQLite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1A000024293AB13000000000 /* XCRemoteSwiftPackageReference "SQLite.swift" */;
+			productName = SQLite;
+		};
+		1B00000C293AB20000000000 /* SQLite */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 1A000024293AB13000000000 /* XCRemoteSwiftPackageReference "SQLite.swift" */;
 			productName = SQLite;
