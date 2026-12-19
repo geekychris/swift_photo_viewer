@@ -1,0 +1,4 @@
+# PhotoManager is a macOS (Xcode) app: it builds on the m1-macos agent via the Jenkinsfile, not on Linux.
+stack: swift-macos-app
+commands:
+  verify: export DEVELOPER_DIR="${DEVELOPER_DIR:-/Applications/Xcode.app/Contents/Developer}"; [ -d "$DEVELOPER_DIR" ] || unset DEVELOPER_DIR; xcodebuild -project PhotoManager.xcodeproj -scheme PhotoManager -destination "platform=macOS,arch=$(uname -m)" -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO test

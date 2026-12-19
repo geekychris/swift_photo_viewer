@@ -9,7 +9,7 @@ class DatabaseManager: ObservableObject {
     private var db: Connection?
     private let databasePath: String
     
-    init() {
+    convenience init() {
         Self.logger.info("Initializing database manager")
         // Create app support directory if it doesn't exist
         let appSupportURL = FileManager.default.urls(for: .applicationSupportDirectory, 
@@ -26,7 +26,12 @@ class DatabaseManager: ObservableObject {
             Self.logger.error("Failed to create directory: \(error.localizedDescription, privacy: .public)")
         }
         
-        databasePath = appDirectory.appendingPathComponent("PhotoManager.sqlite").path
+        self.init(databasePath: appDirectory.appendingPathComponent("PhotoManager.sqlite").path)
+    }
+    
+    /// Opens (creating if needed) the database at an explicit path. Used by `init()` and by tests.
+    init(databasePath: String) {
+        self.databasePath = databasePath
         Self.logger.info("Database path: \(self.databasePath, privacy: .public)")
         
         do {
